@@ -1,0 +1,17 @@
+{
+  "name": "winter-afterglow-lens",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Photograph a gold bloom, a rose ring and a mint willow over a summer river. Time the shutter and save a strip of your own three exposures.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/afterglow-lens/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/afterglow-lens/exposure.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py afterglow-lens"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
